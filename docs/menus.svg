@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="657" height="120" viewBox="0 0 657 120">
+<rect x="1" y="1" width="215" height="118" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="12" y="24" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#183535">Игра</text>
+<text x="12" y="52" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Новая игра     F2</text>
+<text x="12" y="76" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Пауза               Esc</text>
+<text x="12" y="100" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Выход</text>
+<rect x="221" y="1" width="215" height="118" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="232" y="24" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#183535">Окно</text>
+<text x="232" y="52" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">По размеру экрана</text>
+<text x="232" y="76" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Задать размер…</text>
+<rect x="441" y="1" width="215" height="118" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="452" y="24" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#183535">Справка</text>
+<text x="452" y="52" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Правила             F1</text></svg>

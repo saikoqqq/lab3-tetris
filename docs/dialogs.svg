@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1002" height="214" viewBox="0 0 1002 214">
+<rect x="1" y="1" width="328" height="212" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="14" y="28" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#183535">Размер окна</text>
+<text x="15" y="61" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Ширина</text>
+<rect x="110" y="41" width="158" height="27" rx="0" fill="#fff" stroke="#acb9b1"/>
+<text x="120" y="61" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">720</text>
+<text x="15" y="97" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Высота</text>
+<rect x="110" y="77" width="158" height="27" rx="0" fill="#fff" stroke="#acb9b1"/>
+<text x="120" y="97" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">640</text>
+<text x="15" y="128" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#4f6664">Допустимый диапазон по экрану</text>
+<rect x="15" y="168" width="133" height="28" rx="0" fill="#e0e7df" stroke="none"/>
+<text x="26" y="187" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Применить</text>
+<rect x="163" y="168" width="133" height="28" rx="0" fill="#e0e7df" stroke="none"/>
+<text x="174" y="187" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Отмена</text>
+<rect x="337" y="1" width="328" height="212" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="350" y="28" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#183535">Размер окна</text>
+<text x="351" y="61" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Ширина</text>
+<rect x="446" y="41" width="158" height="27" rx="0" fill="#fff" stroke="#acb9b1"/>
+<text x="456" y="61" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">abc</text>
+<text x="351" y="97" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Высота</text>
+<rect x="446" y="77" width="158" height="27" rx="0" fill="#fff" stroke="#acb9b1"/>
+<text x="456" y="97" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">640</text>
+<text x="351" y="128" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#4f6664">Допустимый диапазон по экрану</text>
+<text x="351" y="151" font-family="DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#a23331">Введите два целых числа.</text>
+<rect x="351" y="168" width="133" height="28" rx="0" fill="#e0e7df" stroke="none"/>
+<text x="362" y="187" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Применить</text>
+<rect x="499" y="168" width="133" height="28" rx="0" fill="#e0e7df" stroke="none"/>
+<text x="510" y="187" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">Отмена</text>
+<rect x="673" y="1" width="328" height="212" rx="0" fill="#f3f1e8" stroke="#bcc8bf"/>
+<text x="686" y="28" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#183535">Правила</text>
+<text x="687" y="58" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c3637">Заполняйте горизонтальные ряды.</text>
+<text x="687" y="80" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c3637">← →   Сдвиг</text>
+<text x="687" y="102" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c3637">↑   Поворот     ↓   Шаг вниз</text>
+<text x="687" y="124" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c3637">Пробел   Сбросить фигуру</text>
+<text x="687" y="146" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#1c3637">Esc   Пауза     F2   Новая игра</text>
+<rect x="797" y="168" width="80" height="28" rx="0" fill="#e0e7df" stroke="none"/>
+<text x="826" y="187" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#1c3637">OK</text></svg>
